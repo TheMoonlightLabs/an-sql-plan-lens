@@ -1,0 +1,7 @@
+name = "an-app-sql-plan-lens"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-sql-plan-lens.sorcora.com"
+custom_domain = true
